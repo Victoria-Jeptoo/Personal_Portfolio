@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VJ Portfolio</title>
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- css -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#" class="logo">Victoria Loise</a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- hero section -->
+    <div class="hero-band"></div>
+
+    <!-- profile -->
+    <main class="container">
+      <!--PROFILE-->
+      <section class="card profile-card">
+        <div class="avatar">VJ</div>
+
+        <div class="profile-info">
+          <span class="badge-available">
+            <span class="dot"></span> Available for opportunities
+          </span>
+
+          <h1>VICTORIA LOISE JEPTOO</h1>
+          <p class="job-title">Frontend Web Developer</p>
+          <p>
+            I am a BSc. IT Student passionate about creating engaging and user-friendly web experiences.
+          </p>
+
+          <div class="profile-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+      </section>
+
+      <!--  ABOUT + SKILLS -->
+      <div class="stack">
+        <section class="card" id="about">
+          <h2>About Me</h2>
+          <p>
+            Short biography: where you study or work and how you got into web
+            development.
+          </p>
+
+          <h3>Interests</h3>
+          <p>Web design, creatingresponsive layouts, learning new skills.</p>
+
+          <h3>Career goals</h3>
+          <p>
+            Become a professional software developer and build useful products.
+          </p>
+        </section>
+
+        <section class="card" id="skills">
+          <h2>Skills</h2>
+
+          <div class="skills-grid">
+            <div class="skill">
+              <div class="ring" style="--value: 90"><span>90%</span></div>
+              <p>HTML5</p>
+            </div>
+            <div class="skill">
+              <div class="ring" style="--value: 85"><span>85%</span></div>
+              <p>CSS3</p>
+            </div>
+            <div class="skill">
+              <div class="ring" style="--value: 60"><span>60%</span></div>
+              <p>JavaScript</p>
+            </div>
+            <div class="skill">
+              <div class="ring" style="--value: 80"><span>80%</span></div>
+              <p>Bootstrap 5</p>
+            </div>
+            <div class="skill">
+              <div class="ring" style="--value: 85"><span>85%</span></div>
+              <p>Responsive Design</p>
+            </div>
+            <div class="skill">
+              <div class="ring" style="--value: 70"><span>70%</span></div>
+              <p>Git and GitHub</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!--  PROJECTS  -->
+      <section id="projects">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="grid-2">
+          <article class="card project-card">
+            <div class="thumb thumb-one">
+              <span class="shape-box"></span>
+              <span class="shape-line"></span>
+              <span class="shape-circle"></span>
+            </div>
+            <h3>Project One</h3>
+            <p>One or two lines describing what it does and who it is for.</p>
+            <div class="tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Bootstrap</span>
+            </div>
+            <a href="#" class="btn btn-primary">View Project</a>
+          </article>
+
+          <article class="card project-card">
+            <div class="thumb thumb-two">
+              <span class="shape-line-top"></span>
+              <span class="shape-line"></span>
+              <span class="shape-square"></span>
+            </div>
+            <h3>Project Two</h3>
+            <p>One or two lines describing what it does and who it is for.</p>
+            <div class="tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Git</span>
+            </div>
+            <a href="#" class="btn btn-primary">View Project</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== CONTACT ===== -->
+      <div class="grid-2" id="contact">
+        <section class="card">
+          <h2>Contact</h2>
+          <ul class="contact-list">
+            <li>
+              <span class="icon-box"><i class="bi bi-envelope"></i></span>
+              victorialoise76@gmail.com
+            </li>
+            <li>
+              <span class="icon-box"><i class="bi bi-telephone"></i></span> +254
+              701 036 286
+            </li>
+            <li>
+              <span class="icon-box"><i class="bi bi-geo-alt"></i></span>
+              Nairobi, Kenya
+            </li>
+            <li>
+              <span class="icon-box"><i class="bi bi-github"></i></span>
+              <a href="https://github.com/Victoria-Jeptoo" target="_blank"
+                >github.com/Victoria-Jeptoo</a
+              >
+            </li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Send a message</h2>
+
+          <form id="contactForm" novalidate>
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@email.com" />
+
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              rows="4"
+              placeholder="How can I help?"
+            ></textarea>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+            </button>
+            <p class="form-message" id="formMessage"></p>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+      <p>
+        &copy; <span id="year"></span> Victoria Loise. Built with HTML, CSS and
+        JavaScript.
+      </p>
+    </footer>
+    <!-- Javascript -->
+    <script src="script.js"></script>
+  </body>
+</html>

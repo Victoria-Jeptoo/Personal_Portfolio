@@ -1,0 +1,489 @@
+/*  COLORS */
+:root {
+  --black-navy: #0F1520;
+  --navy: #1E2D45;
+  --steel: #3E5F7C;
+  --steel-light: #7490AE;
+  --cream: #EFE9D6;
+  --card: #F8F4E8;
+  --tile: #EFE6CF;
+  --text: #3A4556;
+
+  --radius: 14px;
+  --shadow: 0 6px 20px rgba(15, 21, 32, 0.08);
+}
+
+/* RESET AND BASE  */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  color: var(--navy);
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 1.35rem;
+  margin-bottom: 14px;
+}
+
+h3 {
+  font-size: 1rem;
+  margin: 14px 0 4px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/*  NAVBAR  */
+.navbar {
+  background: var(--black-navy);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+}
+
+.logo {
+  color: var(--cream);
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: var(--cream);
+  font-size: 0.9rem;
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.nav-links a:hover {
+  opacity: 1;
+  color: var(--steel-light);
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--cream);
+  margin: 5px 0;
+}
+
+/* Navbar on phones */
+@media (max-width: 767px) {
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: var(--black-navy);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 14px 20px;
+    border-top: 1px solid var(--navy);
+  }
+}
+
+/* Reusable */
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.section-title {
+  margin-top: 36px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 2px solid var(--steel);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-primary {
+  background: var(--steel);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--navy);
+  border-color: var(--navy);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--steel);
+}
+
+.btn-outline:hover {
+  background: var(--steel);
+  color: #fff;
+}
+
+.btn-full {
+  width: 100%;
+  font-family: inherit;
+}
+
+/* One column on phones */
+@media (max-width: 767px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+/* ===== 5. PROFILE ===== */
+.hero-band {
+  height: 120px;
+  background: linear-gradient(var(--black-navy), var(--navy));
+}
+
+.profile-card {
+  margin-top: -80px;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 28px;
+}
+
+.avatar {
+  flex-shrink: 0;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: var(--navy);
+  border: 4px solid var(--steel-light);
+  color: var(--cream);
+  font-size: 2rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.badge-available {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--navy);
+  color: var(--cream);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--steel-light);
+}
+
+.profile-info h1 {
+  font-size: 2rem;
+  margin-top: 8px;
+}
+
+.job-title {
+  font-weight: 600;
+  color: var(--steel);
+  margin-bottom: 4px;
+}
+
+.profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.location {
+  font-size: 0.9rem;
+}
+
+/* Profile on phones: stack and center */
+@media (max-width: 767px) {
+  .profile-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-actions {
+    justify-content: center;
+  }
+}
+/* ===== 6. SKILLS ===== */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+}
+
+.skill {
+  background: var(--tile);
+  border-radius: 10px;
+  padding: 14px 8px;
+  text-align: center;
+}
+
+.skill p {
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-top: 8px;
+  color: var(--navy);
+}
+
+.ring {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: conic-gradient(var(--steel) calc(var(--value) * 1%), #CFC6AE 0);
+  display: grid;
+  place-items: center;
+}
+
+.ring span {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--tile);
+  display: grid;
+  place-items: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+/* Two skill tiles per row on phones */
+@media (max-width: 767px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===== 7. PROJECTS ===== */
+.project-card p {
+  margin-bottom: 10px;
+}
+
+.thumb {
+  width: 100%;
+  height: 140px;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+  object-fit: cover;
+}
+
+.thumb-one { background: var(--navy); }
+.thumb-two { background: var(--steel); }
+
+/* Placeholder shapes inside the thumbnails */
+.thumb span {
+  position: absolute;
+  display: block;
+}
+
+.shape-box {
+  top: 16px; left: 16px;
+  width: 90px; height: 50px;
+  border-radius: 6px;
+  background: var(--steel);
+}
+
+.shape-line {
+  bottom: 22px; left: 16px;
+  width: 150px; height: 8px;
+  border-radius: 4px;
+  background: var(--cream);
+}
+
+.shape-circle {
+  bottom: 14px; right: 16px;
+  width: 50px; height: 50px;
+  border-radius: 50%;
+  background: var(--steel-light);
+}
+
+.shape-line-top {
+  top: 18px; left: 16px;
+  width: 110px; height: 8px;
+  border-radius: 4px;
+  background: var(--steel-light);
+}
+
+.shape-square {
+  top: 18px; right: 18px;
+  width: 75px; height: 75px;
+  border-radius: 10px;
+  background: var(--cream);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.tag {
+  background: var(--steel-light);
+  color: var(--black-navy);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+/* ===== 8. CONTACT ===== */
+.contact-list {
+  list-style: none;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.contact-list a {
+  color: var(--steel);
+  text-decoration: underline;
+}
+
+.icon-box {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: var(--steel-light);
+  color: var(--black-navy);
+  display: grid;
+  place-items: center;
+}
+
+form label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  border: 1px solid var(--steel-light);
+  border-radius: 8px;
+  background: #fff;
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: 2px solid var(--steel);
+  border-color: var(--steel);
+}
+
+.form-message {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.form-message.error   { color: #A33A3A; }
+.form-message.success { color: var(--steel); }
+
+/* ===== 9. FOOTER ===== */
+.footer {
+  background: var(--black-navy);
+  color: var(--cream);
+  text-align: center;
+  padding: 20px;
+  font-size: 0.85rem;
+  margin-top: 40px;
+}
+/* ===== About and Skills: one per row on all screens ===== */
+.stack {
+  display: grid;
+  gap: 20px;
+  margin-top: 20px;
+}
+/* Tablets: 3 skill tiles per row */
+@media (min-width: 768px) and (max-width: 991px) {
+  .skills-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
